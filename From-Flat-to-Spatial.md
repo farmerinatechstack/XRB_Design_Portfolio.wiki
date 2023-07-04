@@ -61,3 +61,6 @@ __Continuous Feedback__: I like the idea of providing continuous feedback to peo
 __Selection Feedback__: to provide feedback on selection, I scale up the tooltip. The tooltip would eventually show some kind of visual information and people could close the tooltip too. I plan to iterate on the whole design, but right now I believe the selection feedback would need the most improvement. In the future, I would especially try to have a more organic scaling animation and other kinds of subtle feedback such as a rush of color, an ephemeral click mark on the tooltip, or a sound.
 
 ![ezgif com-gif-maker (2)](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/e300a6cb-5088-4926-8a75-23555d67de01)
+
+# Conclusion
+That's all for now! Thank you for reading and please reach out if you're interested in diving deeper into these, tooltip design, or product concepts for exploring places around the world in MR.
