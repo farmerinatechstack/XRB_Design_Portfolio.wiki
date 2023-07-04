@@ -32,4 +32,17 @@ __Starting In Screen Space__: I liked how one Google example proposed that we sh
 ![2023July02_08 16 46](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/8a38a012-c978-4727-adc6-0d90dab5ef5e)
 
 # Create a Draft Prototype
-Goal: start building a mixed reality tooltip interaction. I'm currently prototyping a project in which people can explore dioramas and the dioramas provide more information via tooltips that you can select. I knew that I could not complete a full implementation, but I still 
+Goal: prototype a mixed reality tooltip interaction. I'm currently prototyping a project in which people can explore dioramas and the dioramas provide more information via tooltips that people can select. I knew that I could not complete a full implementation within the give time, but I applied some learnings from the module to my prototyping.
+
+__Requested Feedback__
+
+Goals
+* A
+* B
+* C
+Non-Goals
+* A
+* B
+* C
+
+__Physical UI__: I believe it's important to have physically-based and physically-embedded UI in MR experiences. There were great 
