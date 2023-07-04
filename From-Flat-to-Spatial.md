@@ -1,5 +1,5 @@
 # Screen vs Spatial Interactions
-#### Identify 3 key differences and 3 key similarities between screen-space design and spatial design.
+### Identify 3 key differences and 3 key similarities between screen-space design and spatial design.
 
 I generally believe that screen-space design and spatial design are mostly different in terms of design tactics. Many of the strategic goals and considerations of design still apply to both spaces (leveraging multiple interaction inputs, onboarding people effectively, designing for emotion, etc).
 
@@ -13,9 +13,9 @@ Similarities
 * Onboarding: people need some form of onboarding to ease into an experience.
 * Case Coverage: we need to design for and empower people in various ways that they might use the experience.
 
-#### Document finding for future reference.
+### Document finding for future reference.
 ![2023July01_16 32 15](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/17af3a94-1caf-476b-8909-0e6549017627)
-
+I liked how the Meta examples explored the effectiveness of pinch and pull interactions in 2D and 3D space.
 
 
 
