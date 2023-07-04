@@ -36,15 +36,13 @@ Goal: prototype a mixed reality tooltip interaction. I'm currently prototyping a
 
 __Requested Feedback__
 
-Goals
-* A
-* B
-* C
+Feedback Goals
+* Exploring Great Designs: please share if you've ever experienced any really great XR interactions for tooltips or searching on objects.
+* Design Inspiration: if you have proposals for tweaks in the overall direction of any interactions, please share those.
+* Gaze vs Hand-Based Hovering: in what contexts do you prefer gaze- or hover-based interactions?
 
-Non-Goals
-* A
-* B
-* C
+Feedback Non-Goals
+* Visual Design: I didn't spend much time on visual design (lighting, color, textures, iconography, etc) so related feedback would be welcome but is likely too early. Please still share if you have any especially strong inspiration related to visual design.
 
 __Physical UI__: I believe it's important to have physically-based and physically-embedded UI in MR experiences. I started by creating a 3D object that could work as a tooltip. In the future, I would add 2-3 layers of visual designs such as an icon, textured foreground, and possibly a background color.
 
