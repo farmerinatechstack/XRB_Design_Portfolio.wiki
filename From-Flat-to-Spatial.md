@@ -63,4 +63,4 @@ __Selection Feedback__: to provide feedback on selection, I scale up the tooltip
 ![ezgif com-gif-maker (2)](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/e300a6cb-5088-4926-8a75-23555d67de01)
 
 # Conclusion
-That's all for now! Thank you for reading and please reach out if you're interested in diving deeper into these design decisions, tooltip design in general, or product concepts for exploring places around the world in MR. I'll be continuing to prototype in the space during at least H2 2023.
+That's all for now! Thank you for reading and please reach out if you're interested in diving deeper into these design decisions, tooltip design in general, or product concepts for exploring places around the world while leveraging tools such as XR and AI. I'll be continuing to prototype in the space during at least H2 2023.
