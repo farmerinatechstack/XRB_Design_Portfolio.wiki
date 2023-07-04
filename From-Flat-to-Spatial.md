@@ -15,29 +15,21 @@ Similarities
 
 ### Document finding for future reference.
 
-__Consider Pinch and Pull Interactions__
+__Consider Pinch and Pull Interactions__: I liked how one Meta example explored the effectiveness of pinch and pull interactions in 2D and 3D space.
 
 ![2023July01_16 32 15](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/17af3a94-1caf-476b-8909-0e6549017627)
 
-I liked how one Meta example explored the effectiveness of pinch and pull interactions in 2D and 3D space.
-
-__Pointers for Visual Feedback on Pinches__
+__Pointers for Visual Feedback on Pinches__: I liked how one Meta example explored the value of providing visual feedback on pinch strength via a hand-based pointer.
 
 ![2023July01_16 37 58](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/0c542224-a20d-4d43-89c9-cadf255572f6)
 
-I liked how one Meta example explored the value of providing visual feedback on pinch strength via a hand-based pointer.
-
-__Maps for PBR Texturing__
+__Maps for PBR Texturing__: I liked how one Google example provided an overview of why various maps are useful for PBR textures.
 
 ![2023July02_07 58 33](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/9dd8db4a-d2ba-4c8e-800a-4358a6f7dc3f)
 
-I liked how one Google example provided an overview of why various maps are useful for PBR textures.
-
-__Starting In Screen Space__
+__Starting In Screen Space__: I liked how one Google example proposed that we should start people in screen-space and transition them into our spatial designs. They were specifically discussing phone-based spatial designs, but I believe it's worth considering across XR devices. As controversial as it sounds, should we always start users in a 2D UI for the earliest stages of onboarding and then transition them into fully spatial designs?
 
 ![2023July02_08 16 46](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/8a38a012-c978-4727-adc6-0d90dab5ef5e)
-
-I liked how one Google example proposed that we should start people in screen-space and transition them into our spatial designs. They were specifically discussing phone-based spatial designs, but I believe it's worth considering across XR devices. As controversial as it sounds, should we always start users in a 2D UI for the earliest stages of onboarding and then transition them into fully spatial designs?
 
 # Create a Draft Prototype
 Goal: start building a mixed reality tooltip interaction. I'm currently prototyping a project in which people can explore dioramas and the dioramas provide more information via tooltips that you can select. I knew that I could not complete a full implementation, but I still 
