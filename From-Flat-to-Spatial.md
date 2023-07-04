@@ -14,8 +14,9 @@ Similarities
 * Case Coverage: we need to design for and empower people in various ways that they might use the experience.
 
 ### Document finding for future reference.
-![2023July01_16 32 15](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/17af3a94-1caf-476b-8909-0e6549017627)
 
+__Consider Pinch and Pull Interactions__
+![2023July01_16 32 15](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/17af3a94-1caf-476b-8909-0e6549017627)
 I liked how one Meta example explored the effectiveness of pinch and pull interactions in 2D and 3D space.
 
 
@@ -32,3 +33,4 @@ I liked how one Google example provided an overview of why various maps are usef
 I liked how one Google example proposed that we should start people in screen-space and transition them into our spatial designs. They were specifically discussing phone-based spatial designs, but I believe it's worth considering across XR devices. As controversial as it sounds, should we always start users in a 2D UI for the earliest stages of onboarding and then transition them into fully spatial designs?
 
 # Create a Draft Prototype
+Goal: start building a mixed reality tooltip interaction. I'm currently prototyping a project in which people can explore dioramas and the dioramas provide more information via tooltips that you can select. I knew that I could not complete a full implementation, but I still 
