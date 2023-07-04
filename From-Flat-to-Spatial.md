@@ -40,9 +40,14 @@ Goals
 * A
 * B
 * C
+
 Non-Goals
 * A
 * B
 * C
 
-__Physical UI__: I believe it's important to have physically-based and physically-embedded UI in MR experiences. There were great 
+__Physical UI__: I believe it's important to have physically-based and physically-embedded UI in MR experiences. I started by creating a 3D object that could work as a tooltip. In the future, I would add 2-3 layers of visual designs such as an icon, textured foreground, and possibly a background color.
+
+<img width="528" alt="2023July04_09 56 01" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/244ff549-136e-4246-ae15-7600f997884f">
+
+
