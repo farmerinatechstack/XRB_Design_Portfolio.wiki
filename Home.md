@@ -1,1 +1,1 @@
-Welcome to the XRB_Design_Portfolio wiki!
+Welcome to the XRB Design Portfolio wiki! I'll post small tests and progress related to our explorations in the design cohort. These will be snapshots of larger explorations, so message me if you're interested in learning more.
