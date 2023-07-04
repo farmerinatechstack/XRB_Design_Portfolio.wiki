@@ -14,7 +14,8 @@ Similarities
 * Case Coverage: we need to design for and empower people in various ways that they might use the experience.
 
 #### Document finding for future reference.
-![Uploading 2023July01_16.32.15.gif…](I liked how the Meta examples explored the effectiveness of pinch and pull interactions in 2D and 3D space.)
+![2023July01_16 32 15](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/17af3a94-1caf-476b-8909-0e6549017627)
+
 
 
 
