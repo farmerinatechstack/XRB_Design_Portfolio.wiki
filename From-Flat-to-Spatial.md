@@ -50,4 +50,9 @@ __Physical UI__: I believe it's important to have physically-based and physicall
 
 <img width="528" alt="2023July04_09 56 01" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/244ff549-136e-4246-ae15-7600f997884f">
 
+__Intent Feedback__: I like the idea of providing feedback to people as soon as we start to detect their intention. For this prototype, I display a border when people hover over the tooltip. In the future, I believe this could be improved in many ways. The feedback could be redesigned for the button to come forward or animate in some way rather than adding a border. The feedback could also be based on gaze instead of hand input, but that might be confusing to people. The best solution might be to have some very subtle (almost sub-conscious) gaze-based feedback combined with a more obvious but still subtle feedback when the hand hovers.
+
+![ezgif com-gif-maker](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/1b397111-292c-4937-a1c2-45e203391c0c)
+
+
 
