@@ -54,5 +54,10 @@ __Intent Feedback__: I like the idea of providing feedback to people as soon as 
 
 ![ezgif com-gif-maker](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/1b397111-292c-4937-a1c2-45e203391c0c)
 
+__Continuous Feedback__: I like the idea of providing continuous feedback to people using MR experiences, so I prototyped gradually changing the tooltip color from white to orange based on the strength of the pinch. In the future, I might animate physical movement of the tooltip instead. For example, I could imagine the tooltip slightly coming forward or scaling up based on the pinch strength until it finally snaps back into a full selection mode.
+
+![ezgif com-gif-maker (1)](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/82cff616-56a1-4fba-98f0-6ad064923651)
+
+
 
 
