@@ -37,6 +37,8 @@ My original concept was to have people actually select souvenirs directly from t
 ![2023July24_22 25 37](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/2d583f6a-320f-4055-addb-5cfde0fd2102)
 
 ## Next Steps
+Let me know if you'd like to try various prototypes for exploring the world in XR!
+
 I'm really enjoying the cohort experience and my next steps include the following:
 
 * Polish and playtest the current mechanics to determine if they are worth refining.
