@@ -40,4 +40,5 @@ My original concept was to have people actually select souvenirs directly from t
 I'm really enjoying the cohort experience and my next steps include the following:
 
 * Polish and playtest the current mechanics to determine if they are worth refining.
-* Iterate on the UI and UX (especially the menu) to have improved visual design and interactive 2D/3D elements.
+* Iterate on the UI and UX (especially the menu) to have improved visual design and interactive 2D/3D elements. I've posted some of my curated visual inspiration below.
+<img width="546" alt="2023July24_22 33 20" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/3c0ced2a-d042-418a-9c41-8f33999f82d2">
