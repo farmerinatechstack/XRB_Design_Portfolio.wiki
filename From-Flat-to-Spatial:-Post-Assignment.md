@@ -28,7 +28,7 @@ I also plan to improve the menu:
 
 I've been reflecting on the need for continuous feedback in mixed and augmented reality settings. Given that, most of the hover, select, and activation actions are accompanied by at least some form of audio-visual feedback. In the GIF above, I show that hovering over a selectable souvenir causes a hologram-like outline to appear.
 
-My plans to include the continuous feedback include the following:
+My plans to improve the continuous feedback include the following:
 * I might include a way to give feedback while someone is pointing around the souvenir and getting closer. One example would be some form of particle effect or point cloud visualization that demonstrates when they are getting closer.
 * The raycast could have a reticle to help people know exactly where they are pointing.
 
