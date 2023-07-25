@@ -5,6 +5,7 @@ I'll need more weeks to complete more functionality and design passes as we go, 
 
 ## Menu Developments
 ![2023July24_21 59 33](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/53e1a01d-a9d0-432b-a6cc-9197304e2e19)
+
 Our bootcamp inspired me to consider a few new approaches to an application menu.
 * The menu is layered.
 * The menu uses more transparent layers than I have in the past.
