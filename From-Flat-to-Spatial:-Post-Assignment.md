@@ -11,7 +11,7 @@ I'll need more weeks to complete more functionality and design passes as we go, 
 Our bootcamp inspired me to consider a few new approaches to an application menu:
 * The menu is layered.
 * The menu uses more transparent layers than I have in the past.
-* I started to explore more "life" on the menu by having scrolling sprite textures and icons that toggle between silhouettes and full color. A full color icon for the Statue of Liberty Pedestal is shown below.
+* I started to explore more "life" on the menu by having scrolling sprite textures and icons that toggle between silhouettes and full color. Some full color icons are shown below. These toggle on in the menu only once you find them on the model.
 
 <img width="250" alt="2023July24_22 11 07" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/3b97b527-de6b-4711-b8e1-13acffd2d9c9">
 <img width="250" alt="2023July24_22 11 23" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/1a8082b3-3277-426b-abf0-7cb860e6ca99">
