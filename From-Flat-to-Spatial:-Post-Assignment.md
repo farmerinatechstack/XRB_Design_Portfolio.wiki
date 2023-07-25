@@ -23,3 +23,7 @@ I also plan to improve the menu:
 * Add some interactable 3D elements into the menu itself and around the menu.
 * I might consider ways to make the menu more diegetic or spatialized in a person's room.
 
+## Continuous Feedback
+![2023July24_22 14 49](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/69e84fdc-48fb-4c2c-9381-1fc76360564b)
+
+I've been reflecting on the need for continuous feedback in mixed and augmented reality settings. Given that, most of the hover, select, and activation actions are accompanied by at least some form of audio-visual feedback. In the GIF above, I show that hovering over a selectable souvenir causes a hologram-like outline to appear.
