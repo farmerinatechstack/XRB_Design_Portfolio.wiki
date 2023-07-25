@@ -32,6 +32,12 @@ My plans to improve the continuous feedback include the following:
 * The raycast could have a reticle to help people know exactly where they are pointing.
 
 ## Indirect Selection
-My original concept was to have people actually select souvenirs directly from the model with a grab interaction. That is functionally possible and was a compelling idea because many people say they want to "hold and interact artifacts." However, it felt awkward to grab something so small and our cohort discussed the value of indirect selections, so I prototyped selections with raycasts. 
+My original concept was to have people actually select souvenirs directly from the model with a grab interaction. That is functionally possible and was a compelling idea because many people say they want to "touch and hold artifacts." However, it felt awkward to grab something so small and our cohort discussed the value of indirect selections. That led me to prototype indirect selections with raycasts. 
 
 ![2023July24_22 25 37](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/2d583f6a-320f-4055-addb-5cfde0fd2102)
+
+## Next Steps
+I'm really enjoying the cohort experience and my next steps include the following:
+
+* Polish and playtest the current mechanics to determine if they are worth refining.
+* Iterate on the UI and UX (especially the menu) to have improved visual design and interactive 2D/3D elements.
