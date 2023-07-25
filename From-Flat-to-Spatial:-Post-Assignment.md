@@ -8,7 +8,7 @@ I'll need more weeks to complete more functionality and design passes as we go, 
 ## Menu Developments
 ![2023July24_21 59 33](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/53e1a01d-a9d0-432b-a6cc-9197304e2e19)
 
-Our bootcamp inspired me to consider a few new approaches to an application menu.
+Our bootcamp inspired me to consider a few new approaches to an application menu:
 * The menu is layered.
 * The menu uses more transparent layers than I have in the past.
 * I started to explore more "life" on the menu by having scrolling sprite textures and icons that toggle between silhouettes and full color. A full color icon for the Statue of Liberty Pedestal is shown below.
@@ -17,4 +17,9 @@ Our bootcamp inspired me to consider a few new approaches to an application menu
 <img width="250" alt="2023July24_22 11 07" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/3b97b527-de6b-4711-b8e1-13acffd2d9c9">
 <img width="250" alt="2023July24_22 11 23" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/1a8082b3-3277-426b-abf0-7cb860e6ca99">
 <img width="250" alt="2023July24_22 11 30" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/38d017fd-c4dd-4c1a-ac79-20a8ddd634a3">
+
+I also plan to improve the menu:
+* Improve the visual design (especially colors, fonts, and composition).
+* Add some interactable 3D elements into the menu itself and around the menu.
+* I might consider ways to make the menu more diegetic or spatialized in a person's room.
 
