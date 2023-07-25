@@ -27,3 +27,12 @@ I also plan to improve the menu:
 ![2023July24_22 14 49](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/69e84fdc-48fb-4c2c-9381-1fc76360564b)
 
 I've been reflecting on the need for continuous feedback in mixed and augmented reality settings. Given that, most of the hover, select, and activation actions are accompanied by at least some form of audio-visual feedback. In the GIF above, I show that hovering over a selectable souvenir causes a hologram-like outline to appear.
+
+My plans to include the continuous feedback include the following:
+* I might include a way to give feedback while someone is pointing around the souvenir and getting closer. One example would be some form of particle effect or point cloud visualization that demonstrates when they are getting closer.
+* The raycast could have a reticle to help people know exactly where they are pointing.
+
+## Indirect Selection
+My original concept was to have people actually select souvenirs directly from the model with a grab interaction. That is functionally possible and was a compelling idea because many people say they want to "hold and interact artifacts." However, it felt awkward to grab something so small and our cohort discussed the value of indirect selections, so I prototyped selections with raycasts. 
+
+![2023July24_22 25 37](https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/2d583f6a-320f-4055-addb-5cfde0fd2102)
