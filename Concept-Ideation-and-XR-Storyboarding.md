@@ -3,7 +3,7 @@
 * Reflections - ShapesXR is Cool: I want to refine my previous skills in Blender and Unity while also creating playable prototypes, so I didn't use ShapesXR for my prototyping this week. Still, I did explore the ShapesXR platform and loved what I saw. It's great to see the evolutions since the days of Tvori and I can imagine myself using ShapesXR for future team collaborations.
 * Reflections - Creative Exercises: it has been a while since I used formal concept generation activities, so I appreciated the material on concepts such as brainwalks/brainwriting and bodystorming. The following workflow diagram from Microsoft also struck me as especially relatable with regard to how winding and unpredictable the concepting and prototyping process can be.
 
-<img width="274" alt="2023August07_08 11 11" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/f46adc3d-253c-4037-9d6b-6a4b58921b1d">
+<img width="500" alt="2023August07_08 11 11" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/f46adc3d-253c-4037-9d6b-6a4b58921b1d">
 
 
 * Reflections - Concepting Best Practices: I liked revisiting many of the best practices. Examples include: go for quantity, set a time limit, swap concepts to build on concepts, set a design goal, consider using expert reviews and role play.
