@@ -12,17 +12,20 @@
 **Title**
 
 <img width="292" alt="2023August08_17 35 48" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/031a6aa2-324e-4753-8b72-574d2fca3a05">
+
 * A
 * B
 
 **Title**
 
 <img width="293" alt="2023August08_17 36 01" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/0c4affb6-4acc-482c-b149-d3967994087e">
+
 * A
 * B
 
 **Title**
 
 <img width="298" alt="2023August08_17 36 39" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/2be72d46-5d64-4945-b229-68d52c16f773">
+
 * A
 * B
