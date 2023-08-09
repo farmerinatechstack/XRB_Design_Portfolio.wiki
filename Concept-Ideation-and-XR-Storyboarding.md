@@ -21,7 +21,7 @@ For my moodboarding, I looked at experiences across the global exploration and t
 </p>
 
 # Design Exploration
-**Browse Places**
+_**Browse Places**_
 
 <p align="center">
 <img width="292" alt="2023August08_17 35 48" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/031a6aa2-324e-4753-8b72-574d2fca3a05">
@@ -30,7 +30,7 @@ For my moodboarding, I looked at experiences across the global exploration and t
 * I envision that people start by placing a "world browser" in their room.
 * I'm exploring how to leverage tools such as Cesium or Google Maps tiles for this. Right now I just created a basic room layout with a Statue of Liberty model to represent a place.
 
-**Join Friends**
+_**Join Friends**_
 
 <p align="center">
 <img width="293" alt="2023August08_17 36 01" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/0c4affb6-4acc-482c-b149-d3967994087e">
@@ -38,13 +38,13 @@ For my moodboarding, I looked at experiences across the global exploration and t
 
 * If your friends are in certain areas, you can select to join them too.
 
-**Explore With Friends**
+_**Explore With Friends**_
 
 <p align="center">
 <img width="298" alt="2023August08_17 36 39" src="https://github.com/farmerinatechstack/XRB_Design_Portfolio/assets/3243504/2be72d46-5d64-4945-b229-68d52c16f773">
 </p>
 
-* Once you join a friend, you can keep exploring together.
+* Once you join a friend, they enter your space and you can keep exploring together.
 
 # Conclusion
 My concepts and designs are starting to converge, so in the coming weeks I'm most eager to further develop some playable prototypes and start test-selling mock ups of my updated concepts.
